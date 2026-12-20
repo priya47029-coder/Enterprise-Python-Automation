@@ -1,0 +1,2 @@
+[console_scripts]
+weather-report = weather_automation.cli:main

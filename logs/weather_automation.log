@@ -1,0 +1,11 @@
+2026-12-20 13:43:05,612 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-20 13:43:05,614 - INFO - Added job "WeatherScheduler.generate_scheduled_report" to job store "default"
+2026-12-20 13:43:05,614 - INFO - Scheduler started
+2026-12-20 13:43:17,570 - INFO - Scheduler has been shut down
+2026-12-20 13:44:15,259 - INFO - PDF generated: reports\Chennai_weather_report_20261220_134415.pdf
+2026-12-20 13:44:29,056 - INFO - PDF generated: reports\Mumbai_weather_report_20261220_134429.pdf
+2026-12-20 13:45:03,726 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-20 13:45:03,727 - INFO - Added job "WeatherScheduler.generate_scheduled_report" to job store "default"
+2026-12-20 13:45:03,727 - INFO - Scheduler started
+2026-12-20 13:45:12,902 - INFO - Scheduler has been shut down
+2026-12-20 13:47:02,675 - INFO - PDF generated: reports\Chennai_weather_report_20261220_134702.pdf
